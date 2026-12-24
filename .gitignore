@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Project
+reports/results.json
+
+# NOTE: data/noaa.csv is intentionally TRACKED (it is only ~128 KB) so anyone
+# can clone and run the project without downloading the NOAA file themselves.
